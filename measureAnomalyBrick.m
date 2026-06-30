@@ -1,3 +1,5 @@
+% 水泥块立放扫描
+
 function measureAnomalyBrick()
     % ================================================
     % Anomaly Brick Detection Measurement
